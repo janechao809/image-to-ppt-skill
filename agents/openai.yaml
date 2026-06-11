@@ -1,0 +1,7 @@
+interface:
+  display_name: "Yingying Image to PPT"
+  short_description: "Split slide images into editable PPTX objects."
+  default_prompt: "Use $image-to-ppt to convert this slide image into an editable PPTX with split assets, editable text, icons, tables, and layout-faithful reconstruction."
+  brand_color: "#0EA5E9"
+policy:
+  allow_implicit_invocation: true
